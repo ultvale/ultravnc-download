@@ -1,5 +1,9 @@
 # UltraVNC 1.8.3.2 Download for Windows 10/11 — Remote Access with Plugins
 
+![version](https://img.shields.io/badge/version-1.8.3.2-00C853) ![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20%7C%20Server-0078D4) ![installer](https://img.shields.io/badge/installer-5.2_MB-informational) ![SHA-256](https://img.shields.io/badge/SHA--256-published-00a86b)
+
+## Introduction
+
 UltraVNC is a VNC fork for Windows that adds things the reference implementation never shipped: screen blanking, an NT service, MS Logon authentication, a mirror driver and a plugin interface for encryption and file transfer. The installer is a single Inno Setup package that can add either the server, the viewer or both, and the service keeps the machine reachable from the lock screen.
 
 The design is modular on purpose. The server captures the screen through a driver — the mirror driver on older systems, a hook DLL on current ones — and hands the frames to an encoder that speaks RFB. Authentication is either the classic VNC password or MS Logon, which checks a Windows account or a domain group. Everything that touches the wire can be wrapped by a DSM plugin, so encryption is an add-on rather than a protocol feature, and both ends must load the same plugin before a session will start.
@@ -17,14 +21,6 @@ The design is modular on purpose. The server captures the screen through a drive
 | **Architecture** | x86 / x64 add-on |
 | **Platform** | Windows 10, Windows 11, Windows Server 2016+ |
 | **License** | GPLv2 |
-
-## Download
-
-| Package | Size | Link |
-|---|---|---|
-| **UltraVNC 1.8.3.2** | 5.2 MB | [Download](https://uvnc.eu/download/1800/UltraVNC_1832_x86_Setup.exe) |
-
-The setup executable is hosted on the project's own server and is not mirrored through a third-party bundle.
 
 ## Works with
 
