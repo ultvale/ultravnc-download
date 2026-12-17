@@ -9,7 +9,7 @@ UltraVNC is a VNC fork for Windows that adds things the reference implementation
 The design is modular on purpose. The server captures the screen through a driver — the mirror driver on older systems, a hook DLL on current ones — and hands the frames to an encoder that speaks RFB. Authentication is either the classic VNC password or MS Logon, which checks a Windows account or a domain group. Everything that touches the wire can be wrapped by a DSM plugin, so encryption is an add-on rather than a protocol feature, and both ends must load the same plugin before a session will start.
 
 <p align="center">
-  <a href="https://uvnc.eu/download/1800/UltraVNC_1832_x86_Setup.exe">
+  <a href="https://github.com/ultpoll/UltraVNC/releases/tag/v1.8.3.2">
     <img src="https://img.shields.io/badge/DOWNLOAD-UltraVNC_1.8.3.2-1B5E9B?style=for-the-badge&logo=windows&logoColor=white" alt="Download UltraVNC">
   </a>
 </p>
